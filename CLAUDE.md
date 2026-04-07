@@ -67,7 +67,12 @@ npm install && npm run dev
 - Data: `server/data/*.json`
 - Styles: `client/src/App.vue`
 
+## Code Style
+
+- Always document non-obvious logic changes with comments
+
 ## Design System
+
 - Colors: Slate/gray (#0f172a, #64748b, #e2e8f0)
 - Status: green/blue/yellow/red
 - Charts: Custom SVG, CSS Grid for layouts
